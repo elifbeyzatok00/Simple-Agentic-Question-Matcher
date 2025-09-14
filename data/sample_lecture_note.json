@@ -1,0 +1,109 @@
+[
+    {
+      "id": "25dcb571-aa43-4e0d-8bad-850cb007379c",
+      "teacher_id": "c6c5d46a-94c5-4558-9707-d514b4e10564",
+      "school_class_id": "f159076b-579b-4899-b7ad-c9137205265d",
+      "lecture_grade_id": "fen-bilimleri-grade-7",
+      "theme_id": "f796c669-cb6e-44aa-9d84-4b5dd1a2980f",
+      "content_selections": [
+        {
+          "topic_id": "56cf4b77-d864-4952-9b21-8c3e6b608ca5",
+          "subtitle_ids": [],
+          "subtopic_ids": []
+        }
+      ],
+      "status": "content_created",
+      "created_at": "2025-08-15T16:03:49.067934Z",
+      "updated_at": "2025-08-15T16:07:57.334375Z",
+      "chunks": [
+        {
+          "id": "c5c7dff5-371a-4cc1-822d-4b2cdc6e7210",
+          "lecture_note_id": "25dcb571-aa43-4e0d-8bad-850cb007379c",
+          "title": "## 2. Bölüm: Aynalar",
+          "content": "Işığın tamamına yakınını yansıtabilen cisimlere **ayna** denir. Ayna, üzerine gelen ışığı büyük ölçüde geri gönderen yansıtıcı bir yüzeye sahiptir. Bu **yansıtıcı yüzey**in şekline bağlı olarak aynalar iki ana gruba ayrılır:\n\n- **Düz ayna**: Yansıtıcı yüzeyi düz kabul edilen aynalar.\n- **Küresel ayna**: Yansıtıcı yüzeyi küresel kabul edilen aynalar. Küresel aynalar kendi içinde iki alt türe ayrılır: **çukur ayna** ve **tümsek ayna**.\n\nAynaların sınıflandırılmasında temel ölçüt, yansıtıcı yüzeyin geometrik şeklidir. Buna göre, düz yüzeyli aynalar tek bir grubu oluştururken, küresel yüzeyli aynalar içbükey (çukur) ve dışbükey (tümsek) olmak üzere iki alt başlık altında ele alınır.",
+          "chunk_order": 0,
+          "level": "basic"
+        },
+        {
+          "id": "ddccec9d-ae49-47be-b740-b798711dd455",
+          "lecture_note_id": "25dcb571-aa43-4e0d-8bad-850cb007379c",
+          "title": "#### DÜZ AYNA",
+          "content": "Yansıtıcı yüzeyi düz olan aynalara **düz ayna** denir. Düz aynaların yüzeyine paralel gönderilen ışık ışınları, yine birbirine paralel olacak şekilde yansır. Bu özellik, görüntülerin dağılmadan oluşmasını sağlar ve net görüntüler elde edilir.\n\nKullanım alanları:\n- Mağazalardaki deneme kabinleri\n- Marketlerdeki manav reyonları\n- Evlerdeki banyolar\n- Arabaların iç dikiz aynası\n- Periskop ve teleskop gibi teknolojik aletler\n- Bazı binaların dış cepheleri",
+          "chunk_order": 1,
+          "level": "basic"
+        },
+        {
+          "id": "8cee3a0e-8d03-4801-8206-15b1c37d5ee5",
+          "lecture_note_id": "25dcb571-aa43-4e0d-8bad-850cb007379c",
+          "title": "#### KÜRESEL AYNALAR",
+          "content": "Yansıtıcı yüzeyi küresel olan aynalara **küresel ayna** denir. İki çeşittir: çukur ve tümsek.\n\n##### Çukur Ayna\nİç yüzeyi yansıtıcı olan küresel aynalara **çukur ayna** denir. Genellikle cisimleri olduğundan daha büyük göstermek için kullanılır ve bu nedenle \"**dev aynası**\" olarak da adlandırılır.\n\nKullanım Alanları:\n- Makyaj aynası\n- Dişçi aynası\n- El feneri\n- Mikroskop\n- Teleskop\n- Güneş fırını",
+          "chunk_order": 2,
+          "level": "basic"
+        },
+        {
+          "id": "0032fd9b-023a-4399-bb11-5d99f45ea528",
+          "lecture_note_id": "25dcb571-aa43-4e0d-8bad-850cb007379c",
+          "title": "##### Tümsek Ayna",
+          "content": "Dış yüzeyi yansıtıcı olan **küresel aynalara** **tümsek ayna** denir. Cisimlerin olduğundan daha küçük ve düz görünmesini sağlar; bu sayede aynı anda daha geniş bir **görüş alanı** sunar. Küçültme etkisi, çevrenin daha büyük bir bölümünün aynaya sığmasına ve farklı yönlerden gelen alanların tek bakışta izlenebilmesine olanak verir.\n\nKullanım Alanları:\n- Taşıtların yan aynaları\n- Araç altı arama aynaları\n- Mağazalardaki güvenlik aynaları\n- Dar yollar ve otopark çıkışları gibi yerlerde görüş açısını artırmak için",
+          "chunk_order": 3,
+          "level": "basic"
+        },
+        {
+          "id": "08bdeca2-eb3e-48d2-9a59-b71f056bd045",
+          "lecture_note_id": "25dcb571-aa43-4e0d-8bad-850cb007379c",
+          "title": "### DÜZ ÇUKUR VE TÜMSEK AYNALARDA GÖRÜNTÜ",
+          "content": "Aynaların ışığı yansıtmasıyla cisimlerin **görüntü**leri oluşur. Bu görüntüler, **ayna** türüne göre farklı özellikler gösterir.\n\n**Düz ayna** karşısındaki bir cismin görüntüsünün özellikleri:\n- Görüntü aynanın arkasında oluşur.\n- Gerçek değildir; **sanal (zahirî)** bir görüntüdür.\n- Cismin boyu ile aynı boyda ve düzdür.\n- Cismin aynaya olan uzaklığı ile görüntünün aynaya olan uzaklığı eşittir.\n- Cisme göre **simetrik**tir. Bu nedenle ayna karşısında sağ el kaldırıldığında görüntüde sol el kalkmış gibi görünür. Trafikte ambulans ve itfaiye araçlarının önlerindeki yazılar ters yazılır; diğer sürücüler bu yazıları dikiz aynasından düz olarak okuyabilsin diye.",
+          "chunk_order": 4,
+          "level": "basic"
+        },
+        {
+          "id": "05fa1764-dde2-483b-bac9-13a1899d85a5",
+          "lecture_note_id": "25dcb571-aa43-4e0d-8bad-850cb007379c",
+          "title": "#### Küresel Aynalarda Görüntü",
+          "content": "Küresel aynaların merkezinden geçen ve ayna ile birleştiği kabul edilen eksene **asal eksen** denir.\n\n##### Çukur Aynada Görüntü\n**Çukur aynalarda** asal eksene paralel gelen ışınlar, **odak noktası (F)** adı verilen bir noktada toplanacak şekilde yansır. Bir cismin çukur ayna önündeki görüntüsü, cismin aynaya olan mesafesine göre değişir:\n- **Gerçek** veya **sanal** olabilir.\n- **Ters** ve cisimden küçük olabilir.\n- **Ters** ve cismin boyu ile aynı olabilir.\n- **Ters** ve cisimden büyük olabilir.\n- **Düz** ve cisimden büyük olabilir.\n- Görüntü **simetrik değildir**.",
+          "chunk_order": 5,
+          "level": "basic"
+        },
+        {
+          "id": "5cc420c2-d246-44da-af96-26cf6a679b94",
+          "lecture_note_id": "25dcb571-aa43-4e0d-8bad-850cb007379c",
+          "title": "##### Tümsek Aynada Görüntü",
+          "content": "**Tümsek ayna**larda asal eksene paralel gelen ışınlar, **odak noktası (F)** adı verilen bir noktadan çıkıyormuş gibi dağılarak yansır. Bu yansıma biçimi, tümsek aynanın oluşturduğu **görüntünün** temel özelliklerini belirler.\n\nTümsek ayna karşısındaki bir cismin görüntüsünün özellikleri:\n- Her zaman düzdür.\n- Gerçek değil, sanaldır.\n- Cismin boyundan daima küçüktür.\n- Cisim aynadan uzaklaştıkça görüntü küçülür, aynaya yakınlaştıkça büyür.\n- Görüntü simetrik değildir.",
+          "chunk_order": 6,
+          "level": "basic"
+        },
+        {
+          "id": "c716a6f4-9e04-4200-a844-74a55a0d8cae",
+          "lecture_note_id": "25dcb571-aa43-4e0d-8bad-850cb007379c",
+          "title": "### Işığın Kırılması ve Temel Kavramlar",
+          "content": "Işığın, saydam bir ortamdan yoğunluğu farklı başka bir saydam ortama geçerken yön değiştirmesine **ışığın kırılması** denir. Bu yön değiştirme nedeniyle cisimler bulundukları konumdan farklı bir yerde algılanabilir. Su dolu bir bardaktaki çubuğun kırıkmış gibi görünmesi bu duruma örnektir.\n\nIşığın kırılmasıyla ilgili temel kavramlar:\n- **Normal (N):** İki ortamı ayıran yüzeye, ışının temas ettiği noktadan çizilen hayalî dik doğrudur.\n- **Gelen Işın:** Işık kaynağından çıkıp diğer ortamın yüzeyine ulaşan ışındır.\n- **Gelen Açısı:** Gelen ışının normal ile yaptığı açıdır.\n- **Kırılan Işın:** Diğer ortama geçerek doğrultu değiştiren ışındır.\n- **Kırılma Açısı:** Kırılan ışının normal ile yaptığı açıdır.\n\nGelen ve kırılan ışınlara ait açılar yüzeyle değil, normal doğrultusuyla ölçülür ve temas noktası esas alınır. Bu kavramlar, saydam ortamlar arasında geçişte ışığın doğrultusunun nasıl değiştiğini tanımlamak için kullanılır.",
+          "chunk_order": 7,
+          "level": "basic"
+        },
+        {
+          "id": "592392b1-4368-42e1-ba27-7c886f4fbd05",
+          "lecture_note_id": "25dcb571-aa43-4e0d-8bad-850cb007379c",
+          "title": "### Işığın Kırılmasında Yoğunluk, Sınır Açısı ve Tam Yansıma",
+          "content": "Işık ışınları, yoğunlukları farklı saydam ortamlardan geçerken hız değiştirir. Ortam değişimi, ışığın izlediği doğrultuyu da etkiler.\n\n- **Az yoğun ortamdan çok yoğun ortama geçiş:** Işık normale yaklaşarak kırılır ve hızı azalır.\n- **Çok yoğun ortamdan az yoğun ortama geçiş:** Işık normalden uzaklaşarak kırılır ve hızı artar.\n\n**Sınır açısı**, çok yoğun ortamdan az yoğun ortama geçerken kırılma açısının 90° olduğu andaki gelme açısıdır. Gelen ışın bu açıdan daha büyük bir açıyla gelirse, ışın diğer ortama geçemez ve geldiği ortama geri döner. Bu olaya **tam yansıma** denir.\n\nYüzeye dik, yani **normal** üzerinden gelen ışınlar, ortam değiştirse bile kırılmaya uğramadan doğrultularını korur; yalnızca hızları değişir.",
+          "chunk_order": 8,
+          "level": "basic"
+        },
+        {
+          "id": "3e9b5fcb-816e-49ba-ac65-1cc880ec0c23",
+          "lecture_note_id": "25dcb571-aa43-4e0d-8bad-850cb007379c",
+          "title": "#### MERCEK ÇEŞİTLERİ VE KULLANIM ALANLARI",
+          "content": "En az bir yüzeyi küresel olan ve ışığı kırarak görüntü oluşturan saydam araçlara **mercek** denir. Mercekler, geometrik yapılarına göre ikiye ayrılır: ince kenarlı (yakınsak) ve kalın kenarlı (ıraksak).\n\n- **İnce kenarlı (yakınsak) mercek:** Kenarları ortasına göre daha ince olan merceklerdir. **Asal eksen**e paralel gelen ışık ışınlarını bir noktada toplayacak şekilde kırar. Bu noktaya ince kenarlı merceğin **odak noktası (F)** denir.\n\n- **Kalın kenarlı (ıraksak) mercek:** Kenarları ortasına göre daha kalın olan merceklerdir. **Asal eksen**e paralel gelen ışık ışınlarını bir noktadan çıkıyormuş gibi dağıtacak şekilde kırar. Bu noktaya kalın kenarlı merceğin **odak noktası (F)** denir.",
+          "chunk_order": 9,
+          "level": "basic"
+        },
+        {
+          "id": "8303a54e-bd6e-48c2-a319-2f940ae3bf25",
+          "lecture_note_id": "25dcb571-aa43-4e0d-8bad-850cb007379c",
+          "title": "##### Merceklerin Kullanım Alanları",
+          "content": "**Mercek**ler, günlük yaşamda ve bilimsel-teknolojik araçlarda görüntü oluşturma ve görüntüyü büyütme-küçültme gibi amaçlarla kullanılır.\n\n**Göz** ve **Gözlük**: İnsan gözü, **ince kenarlı mercek** yapısına sahiptir. Görme ile ilgili kusurları düzeltmek amacıyla **gözlük**lerde **ince kenarlı** veya **kalın kenarlı mercek**ler kullanılır. Bu mercekler, gözün görüntüyü doğru algılamasına yardımcı olacak biçimde seçilir.\n\n**Teleskop**: Uzaktaki gök cisimlerini yakınlaştırmak için mercekler kullanılır. Böylece uzak konumdaki nesnelerin daha ayrıntılı olarak gözlemlenmesi mümkün olur.\n\n**Mikroskop**: Çok küçük nesne ve canlıları büyüterek incelemek için kullanılır. Mikroskobun yapısında **ince kenarlı mercek** bulunur.\n\n**Fotoğraf Makinesi**: Fotoğrafı çekilecek nesneyi büyütmek veya çekilen alanı genişletmek için mercekler kullanılır. Bu sayede kadrajdaki nesnelerin boyutu ya da kapsanan alan istenilen şekilde ayarlanabilir.\n\n**Projeksiyon Cihazı**: Görüntünün yansıtıldığı zemindeki boyutunu ayarlamak için mercekler kullanılır. Böylece yansıyan görüntünün büyüklüğü ihtiyaca göre düzenlenir.\n\nOrmanlık alanlara atılan cam kırıkları veya şişeler, ince kenarlı mercek gibi davranarak güneş ışığını bir noktada toplayabilir ve kuru otları tutuşturarak yangınlara sebep olabilir.",
+          "chunk_order": 10,
+          "level": "basic"
+        }
+      ]
+    }
+  ]

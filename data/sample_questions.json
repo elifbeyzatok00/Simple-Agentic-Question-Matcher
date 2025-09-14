@@ -1,0 +1,552 @@
+[
+  {
+    "id": "0c4539f2-3117-4c1a-995c-8578f0f9f705",
+    "question": "Projeksiyon cihazında, görüntünün yansıtıldığı zemindeki boyutunu ayarlamak için hangi optik araçtan faydalanılır?",
+    "options": [
+      "Düz ayna",
+      "Tümsek ayna",
+      "Mercek",
+      "Prizma"
+    ],
+    "correct_answer": "Mercek"
+  },
+  {
+    "id": "5ab54f03-fa44-4d86-b539-c529d010fb96",
+    "question": "Aşağıdaki araçlardan hangisinde mercek kullanılmaz?",
+    "options": [
+      "Teleskop",
+      "Fotoğraf Makinesi",
+      "Periskop",
+      "Mikroskop"
+    ],
+    "correct_answer": "Periskop"
+  },
+  {
+    "id": "a644e251-868b-426a-bca6-3e0559e7df74",
+    "question": "Işığın kırılması olayında, iki ortamı ayıran yüzeye, ışının temas ettiği noktadan çizilen hayalî dik doğruya ne ad verilir?",
+    "options": [
+      "Gelen ışın",
+      "Asal eksen",
+      "Kırılan ışın",
+      "Normal (N)"
+    ],
+    "correct_answer": "Normal (N)"
+  },
+  {
+    "id": "b80b9999-3166-426a-90d8-af6d21a1830e",
+    "question": "İnsan gözü, yapısı gereği hangi mercek türüne benzer?",
+    "options": [
+      "Kalın kenarlı mercek",
+      "Düz mercek",
+      "İnce kenarlı mercek",
+      "Iraksak mercek"
+    ],
+    "correct_answer": "İnce kenarlı mercek"
+  },
+  {
+    "id": "6c4223c6-a7dd-491b-9e33-fd8cecf2de31",
+    "question": "Kalın kenarlı merceğin diğer adı aşağıdakilerden hangisidir?",
+    "options": [
+      "Yakınsak",
+      "Toplayıcı",
+      "Iraksak",
+      "Büyüteç"
+    ],
+    "correct_answer": "Iraksak"
+  },
+  {
+    "id": "710f1dac-c905-4799-8af7-f9e79233b909",
+    "question": "Küresel aynaların merkezinden geçtiği kabul edilen eksene ne ad verilir?",
+    "options": [
+      "Odak noktası",
+      "Normal",
+      "Asal eksen",
+      "Yansıma çizgisi"
+    ],
+    "correct_answer": "Asal eksen"
+  },
+  {
+    "id": "3e76b9bb-0533-4cc4-b4dc-125dea9ddd8e",
+    "question": "Bir cismin görüntüsünün boyu, cismin kendi boyuna eşit ise kullanılan ayna türü hangisidir?",
+    "options": [
+      "Sadece çukur ayna",
+      "Sadece tümsek ayna",
+      "Düz ayna veya çukur ayna olabilir",
+      "Sadece düz ayna"
+    ],
+    "correct_answer": "Düz ayna veya çukur ayna olabilir"
+  },
+  {
+    "id": "3767ad2a-5da6-4373-a171-15843a5756cb",
+    "question": "En az bir yüzeyi küresel olan ve ışığı kırarak görüntü oluşturan saydam araçlara ne denir?",
+    "options": [
+      "Ayna",
+      "Mercek",
+      "Filtre",
+      "Opak cisim"
+    ],
+    "correct_answer": "Mercek"
+  },
+  {
+    "id": "d1f063eb-0a01-4fb2-9b1e-82e06a47d301",
+    "question": "Su dolu bir bardaktaki kaşığın kırıkmış gibi görünmesinin sebebi nedir?",
+    "options": [
+      "Işığın yansıması",
+      "Işığın kırılması",
+      "Işığın doğrusal yayılması",
+      "Işığın renklere ayrılması"
+    ],
+    "correct_answer": "Işığın kırılması"
+  },
+  {
+    "id": "07f8a5e9-363e-47df-a93c-cdad83ed70a4",
+    "question": "Tümsek aynaya asal eksene paralel gelen ışınlar nasıl yansır?",
+    "options": [
+      "Aynanın önündeki odak noktasında toplanacak şekilde",
+      "Yine asal eksene paralel olarak",
+      "Aynanın arkasındaki odak noktasından (F) çıkıyormuş gibi dağılarak",
+      "Geldikleri doğrultuda geri dönerek"
+    ],
+    "correct_answer": "Aynanın arkasındaki odak noktasından (F) çıkıyormuş gibi dağılarak"
+  },
+  {
+    "id": "cfc25b3f-b519-440c-aa86-91fec0ee3407",
+    "question": "Tümsek ayna karşısındaki bir cismin görüntüsü için aşağıdakilerden hangisi her zaman doğrudur?",
+    "options": [
+      "Görüntü terstir.",
+      "Görüntü gerçektir.",
+      "Görüntünün boyu cismin boyundan daima küçüktür.",
+      "Görüntünün boyu cismin boyuna eşittir."
+    ],
+    "correct_answer": "Görüntünün boyu cismin boyundan daima küçüktür."
+  },
+  {
+    "id": "7432c57a-6821-408d-9cad-59371082e4cb",
+    "question": "Görüntünün cisme göre simetrik (örneğin sağ elin sol el gibi görünmesi) olduğu ayna türü hangisidir?",
+    "options": [
+      "Çukur ayna",
+      "Tümsek ayna",
+      "Düz ayna",
+      "Büyüteç"
+    ],
+    "correct_answer": "Düz ayna"
+  },
+  {
+    "id": "337a7bb3-ab3d-4a9f-b28a-da7b683396e4",
+    "question": "Ambulans ve itfaiye araçlarının önlerindeki yazıların ters yazılmasının sebebi nedir?",
+    "options": [
+      "Tümsek aynalarda düz okunması için",
+      "Diğer sürücülerin dikiz aynasından yazıyı düz okuyabilmesi için",
+      "Uluslararası bir standart olduğu için",
+      "Çukur aynalarda daha net görünmesi için"
+    ],
+    "correct_answer": "Diğer sürücülerin dikiz aynasından yazıyı düz okuyabilmesi için"
+  },
+  {
+    "id": "73fd9530-cb07-48b4-b354-21b2ed4c11de",
+    "question": "Işığı bir noktada toplayan optik araçlar hangileridir?",
+    "options": [
+      "Çukur ayna ve kalın kenarlı mercek",
+      "Tümsek ayna ve ince kenarlı mercek",
+      "Çukur ayna ve ince kenarlı mercek",
+      "Düz ayna ve kalın kenarlı mercek"
+    ],
+    "correct_answer": "Çukur ayna ve ince kenarlı mercek"
+  },
+  {
+    "id": "e44eb582-1f9e-459d-aee1-50b4508441d2",
+    "question": "Işığın, saydam bir ortamdan yoğunluğu farklı başka bir saydam ortama geçerken yön değiştirmesi olayına ne denir?",
+    "options": [
+      "Işığın yansıması",
+      "Işığın soğurulması",
+      "Işığın kırılması",
+      "Tam yansıma"
+    ],
+    "correct_answer": "Işığın kırılması"
+  },
+  {
+    "id": "53d0ddc7-4cb9-4fec-aa50-cc5166c366e2",
+    "question": "Daha geniş bir görüş alanı sağlamak amacıyla kullanılan ve cisimleri olduğundan daha küçük gösteren ayna türü hangisidir?",
+    "options": [
+      "Çukur ayna",
+      "Tümsek ayna",
+      "Düz ayna",
+      "Makyaj aynası"
+    ],
+    "correct_answer": "Tümsek ayna"
+  },
+  {
+    "id": "07468c36-796a-4e56-bbc0-62648932068d",
+    "question": "Gelen ışının normal ile yaptığı açıya ne ad verilir?",
+    "options": [
+      "Kırılma açısı",
+      "Yansıma açısı",
+      "Sınır açısı",
+      "Gelme açısı"
+    ],
+    "correct_answer": "Gelme açısı"
+  },
+  {
+    "id": "7943e219-c6f7-44be-afe3-b8b17a853384",
+    "question": "Araç altı arama aynalarında hangi tür ayna kullanılır ve bunun sebebi nedir?",
+    "options": [
+      "Çukur ayna, küçük detayları büyütmek için",
+      "Düz ayna, net görüntü almak için",
+      "Tümsek ayna, geniş bir alanı tek bakışta görebilmek için",
+      "İnce kenarlı mercek, görüntüyü odaklamak için"
+    ],
+    "correct_answer": "Tümsek ayna, geniş bir alanı tek bakışta görebilmek için"
+  },
+  {
+    "id": "0d813704-4ba5-4e81-b9d8-4692ccf524ae",
+    "question": "I. Teleskop, II. Mikroskop, III. El feneri. Verilen araçlardan hangilerinin yapısında çukur ayna bulunur?",
+    "options": [
+      "Yalnız I",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "correct_answer": "I, II ve III"
+  },
+  {
+    "id": "b0ee7e85-a4f7-4622-9177-b856f83de9ab",
+    "question": "Düz bir ayna karşısında duran bir kişinin görüntüsü için aşağıdakilerden hangisi yanlıştır?",
+    "options": [
+      "Görüntü sanaldır (zahirî).",
+      "Görüntünün boyu cismin boyundan büyüktür.",
+      "Görüntü cisme göre simetriktir.",
+      "Cismin aynaya uzaklığı ile görüntünün aynaya uzaklığı eşittir."
+    ],
+    "correct_answer": "Görüntünün boyu cismin boyundan büyüktür."
+  },
+  {
+    "id": "0aa43759-02f1-4898-a36d-f9f04e7a500d",
+    "question": "Kenarları ortasına göre daha ince olan ve üzerine gelen paralel ışınları bir noktada toplayan mercek türü hangisidir?",
+    "options": [
+      "Kalın kenarlı mercek",
+      "İnce kenarlı mercek",
+      "Düz mercek",
+      "Tümsek ayna"
+    ],
+    "correct_answer": "İnce kenarlı mercek"
+  },
+  {
+    "id": "ffba7d3c-5d16-41b5-ab4b-0f17c9eebd94",
+    "question": "Diş hekimlerinin, dişi daha büyük ve detaylı görmek için kullandığı ayna çeşidi aşağıdakilerden hangisidir?",
+    "options": [
+      "Tümsek ayna",
+      "Düz ayna",
+      "Çukur ayna",
+      "Boy aynası"
+    ],
+    "correct_answer": "Çukur ayna"
+  },
+  {
+    "id": "39b80092-3336-4ae3-8616-9404fb904bd1",
+    "question": "Işık ışınları ortam değiştirirken aşağıdakilerden hangisi kesinlikle değişir? (Yüzeye dik gelmediği varsayılırsa)",
+    "options": [
+      "Sadece hızı",
+      "Sadece doğrultusu",
+      "Hem hızı hem de doğrultusu",
+      "Ne hızı ne de doğrultusu"
+    ],
+    "correct_answer": "Hem hızı hem de doğrultusu"
+  },
+  {
+    "id": "3c9b3313-0ffa-4635-8c12-1b87d4864883",
+    "question": "Aynaların sınıflandırılmasında kullanılan temel ölçüt aşağıdakilerden hangisidir?",
+    "options": [
+      "Yapıldığı malzemenin cinsi",
+      "Yansıtıcı yüzeyin geometrik şekli",
+      "Aynanın boyutu",
+      "Işığı soğurma miktarı"
+    ],
+    "correct_answer": "Yansıtıcı yüzeyin geometrik şekli"
+  },
+  {
+    "id": "2b5d991f-ad72-46c7-9eef-cbbb20d9f255",
+    "question": "Düz aynada oluşan görüntü için kullanılan \"sanal (zahirî)\" ifadesi ne anlama gelir?",
+    "options": [
+      "Görüntünün bir ekran üzerine düşürülebildiği",
+      "Görüntünün aynanın arkasında oluştuğu ve bir ekran üzerine düşürülemediği",
+      "Görüntünün cisimden daha küçük olduğu",
+      "Görüntünün ters olduğu"
+    ],
+    "correct_answer": "Görüntünün aynanın arkasında oluştuğu ve bir ekran üzerine düşürülemediği"
+  },
+  {
+    "id": "3530b5d1-ff29-47e2-a5ae-7a2d7351ed01",
+    "question": "Tam yansıma olayının gerçekleşmesi için aşağıdakilerden hangisi gereklidir?",
+    "options": [
+      "Işığın az yoğun ortamdan çok yoğun ortama geçmesi",
+      "Işığın çok yoğun ortamdan az yoğun ortama sınır açısından daha büyük bir açıyla gelmesi",
+      "Işığın yüzeye dik olarak gelmesi",
+      "Işığın çok yoğun ortamdan az yoğun ortama sınır açısından daha küçük bir açıyla gelmesi"
+    ],
+    "correct_answer": "Işığın çok yoğun ortamdan az yoğun ortama sınır açısından daha büyük bir açıyla gelmesi"
+  },
+  {
+    "id": "090212e9-8ad6-4bb2-84a3-3f49dbdfc0ed",
+    "question": "Bir cismin çukur ayna önündeki görüntüsü için aşağıdakilerden hangisi kesinlikle söylenemez?",
+    "options": [
+      "Ters ve cisimden büyük olabilir.",
+      "Düz ve cisimden büyük olabilir.",
+      "Her zaman sanaldır.",
+      "Gerçek veya sanal olabilir."
+    ],
+    "correct_answer": "Her zaman sanaldır."
+  },
+  {
+    "id": "ae4e61cc-16b9-4c16-8dd5-d6d68394fc1d",
+    "question": "Aşağıdakilerden hangisi çukur aynanın kullanıldığı yerlerden biridir?",
+    "options": [
+      "Araçların yan aynaları",
+      "Mağaza güvenlik aynaları",
+      "Güneş fırını",
+      "Otopark çıkışları"
+    ],
+    "correct_answer": "Güneş fırını"
+  },
+  {
+    "id": "8124fe1d-ae12-49f3-b111-8f4e1e709406",
+    "question": "Genellikle cisimleri olduğundan daha büyük göstermek için kullanılan ve \"dev aynası\" olarak da bilinen ayna türü hangisidir?",
+    "options": [
+      "Düz ayna",
+      "Tümsek ayna",
+      "Çukur ayna",
+      "Periskop aynası"
+    ],
+    "correct_answer": "Çukur ayna"
+  },
+  {
+    "id": "7c4634d8-b57e-48e4-91d8-1f59dafb4041",
+    "question": "Işığın neredeyse tamamını yansıtma özelliğine sahip cisimlere ne ad verilir?",
+    "options": [
+      "Mercek",
+      "Ayna",
+      "Prizma",
+      "Filtre"
+    ],
+    "correct_answer": "Ayna"
+  },
+  {
+    "id": "f4a2e134-9465-4059-a527-d3c753064f9f",
+    "question": "Çok yoğun ortamdan az yoğun ortama geçen ışının kırılma açısının 90° olduğu andaki gelme açısına ne denir?",
+    "options": [
+      "Kırılma açısı",
+      "Yansıma açısı",
+      "Sınır açısı",
+      "Gelişigüzel açı"
+    ],
+    "correct_answer": "Sınır açısı"
+  },
+  {
+    "id": "cb3f03c7-8342-47d2-8d7d-e0e1f3232629",
+    "question": "Işık, çok yoğun bir ortamdan (örneğin su) az yoğun bir ortama (örneğin hava) geçerken hızı nasıl değişir?",
+    "options": [
+      "Azalır",
+      "Artar",
+      "Değişmez",
+      "Sıfır olur"
+    ],
+    "correct_answer": "Artar"
+  },
+  {
+    "id": "dd136e49-cfed-426d-8a4b-4bede9fc5497",
+    "question": "Görüntünün hem ters hem de cisimden küçük olabildiği ayna türü hangisidir?",
+    "options": [
+      "Düz ayna",
+      "Tümsek ayna",
+      "Çukur ayna",
+      "Hiçbiri"
+    ],
+    "correct_answer": "Çukur ayna"
+  },
+  {
+    "id": "91c208e7-b698-4f96-a1a7-07237bf3f1e9",
+    "question": "Düz aynaya gönderilen birbirine paralel ışık ışınları nasıl yansır?",
+    "options": [
+      "Bir noktada toplanarak",
+      "Dağılarak",
+      "Yine birbirine paralel olarak",
+      "Geri yansımayarak"
+    ],
+    "correct_answer": "Yine birbirine paralel olarak"
+  },
+  {
+    "id": "b4159dae-5620-4137-95b9-7f1b99be725d",
+    "question": "Hem gerçek hem de sanal görüntü oluşturabilen ayna türü aşağıdakilerden hangisidir?",
+    "options": [
+      "Düz ayna",
+      "Tümsek ayna",
+      "Çukur ayna",
+      "Tüm aynalar"
+    ],
+    "correct_answer": "Çukur ayna"
+  },
+  {
+    "id": "eace7e00-33c2-42d8-b2f3-001c71d44e3d",
+    "question": "İki ortamı ayıran yüzeye dik olarak (normal üzerinden) gelen ışınların hareketi için ne söylenebilir?",
+    "options": [
+      "Kırılmaya uğrayarak normale yaklaşır.",
+      "Kırılmaya uğramadan doğrultularını korur.",
+      "Tam yansımaya uğrar.",
+      "Kırılmaya uğrayarak normalden uzaklaşır."
+    ],
+    "correct_answer": "Kırılmaya uğramadan doğrultularını korur."
+  },
+  {
+    "id": "b2d0b6a4-369f-433b-add5-21f37678b0a8",
+    "question": "İnce kenarlı mercek için kullanılan diğer isim aşağıdakilerden hangisidir?",
+    "options": [
+      "Iraksak",
+      "Yakınsak",
+      "Dağıtıcı",
+      "Uzaklaştırıcı"
+    ],
+    "correct_answer": "Yakınsak"
+  },
+  {
+    "id": "da6b7e04-0914-4e12-9d7d-0336de9ee8de",
+    "question": "Kalın kenarlı (ıraksak) merceğe asal eksene paralel gelen ışık ışınları nasıl kırılır?",
+    "options": [
+      "Bir noktada toplanacak şekilde",
+      "Bir noktadan çıkıyormuş gibi dağılarak",
+      "Kırılmadan yoluna devam ederek",
+      "Paralelliğini koruyarak"
+    ],
+    "correct_answer": "Bir noktadan çıkıyormuş gibi dağılarak"
+  },
+  {
+    "id": "4bc75e21-ea44-442d-b4bf-327ce671f2e9",
+    "question": "Taşıtların yan aynalarında neden tümsek ayna kullanılır?",
+    "options": [
+      "Görüntüyü büyütmek için",
+      "Görüntüyü ters çevirmek için",
+      "Daha geniş bir alanı göstererek görüş alanını artırmak için",
+      "Görüntüyü renkli göstermek için"
+    ],
+    "correct_answer": "Daha geniş bir alanı göstererek görüş alanını artırmak için"
+  },
+  {
+    "id": "68c05c52-68ad-437e-a168-f68731326324",
+    "question": "Bir cisim tümsek aynadan uzaklaştırılırsa görüntüsünün boyu nasıl değişir?",
+    "options": [
+      "Büyür",
+      "Değişmez",
+      "Önce büyür sonra küçülür",
+      "Küçülür"
+    ],
+    "correct_answer": "Küçülür"
+  },
+  {
+    "id": "1d36be4b-de7a-4b7d-91c1-2f1a27389d70",
+    "question": "Işık, az yoğun bir ortamdan (örneğin hava) çok yoğun bir ortama (örneğin su) geçerken nasıl bir yol izler?",
+    "options": [
+      "Normale yaklaşarak kırılır.",
+      "Normalden uzaklaşarak kırılır.",
+      "Doğrultusunu değiştirmeden geçer.",
+      "Tam yansımaya uğrar."
+    ],
+    "correct_answer": "Normale yaklaşarak kırılır."
+  },
+  {
+    "id": "a94f5ef7-f60f-4744-b3ef-8bbe087fb445",
+    "question": "Yansıtıcı yüzeyi küresel olan aynalar hangi iki alt gruba ayrılır?",
+    "options": [
+      "Düz ve eğik ayna",
+      "Yakınsak ve ıraksak ayna",
+      "Çukur ve tümsek ayna",
+      "Sanal ve gerçek ayna"
+    ],
+    "correct_answer": "Çukur ve tümsek ayna"
+  },
+  {
+    "id": "c3a34823-9db1-4c1c-854a-20f5b4f132d7",
+    "question": "Işığı dağıtarak yansıtan veya kıran optik araçlar hangileridir?",
+    "options": [
+      "Çukur ayna ve ince kenarlı mercek",
+      "Tümsek ayna ve kalın kenarlı mercek",
+      "Düz ayna ve ince kenarlı mercek",
+      "Tümsek ayna ve çukur ayna"
+    ],
+    "correct_answer": "Tümsek ayna ve kalın kenarlı mercek"
+  },
+  {
+    "id": "3ec92e00-5a87-4b3e-8d63-de841c0a8313",
+    "question": "Oluşturduğu görüntü daima düz, sanal ve cisimden küçük olan ayna türü hangisidir?",
+    "options": [
+      "Düz ayna",
+      "Çukur ayna",
+      "Tümsek ayna",
+      "Makyaj aynası"
+    ],
+    "correct_answer": "Tümsek ayna"
+  },
+  {
+    "id": "f777ecb7-ec9b-47c1-b8b2-999f2b338928",
+    "question": "Çukur aynaya asal eksene paralel olarak gelen ışınlar yansıdıktan sonra nerede toplanır?",
+    "options": [
+      "Aynanın arkasında herhangi bir noktada",
+      "Odak noktasında (F)",
+      "Asal eksen üzerinde farklı noktalarda",
+      "Aynanın merkezinde"
+    ],
+    "correct_answer": "Odak noktasında (F)"
+  },
+  {
+    "id": "fe2660e6-3134-452e-bb66-dea3e062fa5f",
+    "question": "Ormanlık alanlara atılan cam kırıklarının yangına sebep olmasının nedeni nedir?",
+    "options": [
+      "Kalın kenarlı mercek gibi davranarak ışığı dağıtması",
+      "Ayna gibi davranarak ışığı yansıtması",
+      "İnce kenarlı mercek gibi davranarak güneş ışığını bir noktada toplaması",
+      "Camın kolay alev alması"
+    ],
+    "correct_answer": "İnce kenarlı mercek gibi davranarak güneş ışığını bir noktada toplaması"
+  },
+  {
+    "id": "f76a173b-8e15-4e0b-82c3-b8ca1c48d0a7",
+    "question": "Kırılma açısı, kırılan ışının hangi doğru ile yaptığı açıdır?",
+    "options": [
+      "Ortamları ayıran yüzey ile",
+      "Normal ile",
+      "Gelen ışın ile",
+      "Asal eksen ile"
+    ],
+    "correct_answer": "Normal ile"
+  },
+  {
+    "id": "8cdf2d4a-0354-4f7c-acdc-0198ca94cf02",
+    "question": "Çok küçük nesneleri ve canlıları büyüterek incelememizi sağlayan mikroskopta hangi tür mercek bulunur?",
+    "options": [
+      "Kalın kenarlı mercek",
+      "İnce kenarlı mercek",
+      "Düz cam",
+      "Tümsek ayna"
+    ],
+    "correct_answer": "İnce kenarlı mercek"
+  },
+  {
+    "id": "a219e9cb-4099-4a35-ae36-ef38affbb1cb",
+    "question": "Aşağıdakilerden hangisi tümsek aynanın bir kullanım alanıdır?",
+    "options": [
+      "El feneri",
+      "Mikroskop",
+      "Makyaj aynası",
+      "Mağazalardaki güvenlik aynaları"
+    ],
+    "correct_answer": "Mağazalardaki güvenlik aynaları"
+  },
+  {
+    "id": "28a9ee10-be2a-4946-872f-69b916f4c992",
+    "question": "Aşağıdakilerden hangisi bir düz ayna kullanım alanı değildir?",
+    "options": [
+      "Mağazalardaki deneme kabinleri",
+      "Dişçi aynası",
+      "Evlerdeki banyolar",
+      "Periskop"
+    ],
+    "correct_answer": "Dişçi aynası"
+  }
+]
